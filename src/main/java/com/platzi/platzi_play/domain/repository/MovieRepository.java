@@ -11,6 +11,5 @@ public interface MovieRepository {
     MovieDto getById(Long id);
     MovieDto save(MovieDto movieDto);
     MovieDto update(Long id, UpdateMovieDto updateMovieDto);
-
     void deleteById(Long id);
 }
