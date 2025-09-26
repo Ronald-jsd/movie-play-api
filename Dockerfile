@@ -7,6 +7,6 @@ RUN gradle bootJar --no-daemon
 # ETAPA 2: Runtime con JDK 17 (Ejecución)
 FROM eclipse-temurin:17-jdk
 WORKDIR /app
-COPY --from=build /app/build/libs/*.jar platzi.play.jar
+COPY --from=build /app/build/libs/*.jar platzi_play.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-Dspring.profiles.active=prod", "-jar", "platzi_play.jar"]
